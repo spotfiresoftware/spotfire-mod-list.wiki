@@ -61,7 +61,7 @@ Select a column to sort by in order to sort the list by a column in your dataset
 
 Hierarchies are sorted hierarchically. The value of each node in the hierarchy is taken to be the sum of the values in all the leaves below it.
 
-## Search
+## Searching
 Move the mouse over the list, click on the small gear icon to the left of the first item in the list and check the checkbox to make the search field visible. Start typing in the search box to filter the list.
 
 The following subset of the Spotfire search syntax is supported:
