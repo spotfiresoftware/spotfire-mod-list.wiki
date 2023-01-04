@@ -1,5 +1,7 @@
 This Mod for TIBCO Spotfire® can be used to display a selectable list of unique values in a column or a hierarchy.
 
+<img src="https://community.tibco.com/servlet/rtaImage?eid=ka64z0000008RhU&feoid=00N4z000003259u&refid=0EM4z000003UmPC" alt="List Mod for TIBCO Spotfire®" width="520" height="325">
+
 # Installation
 
 ## Opening the visualization in TIBCO Spotfire® Analyst
